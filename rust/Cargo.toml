@@ -1,0 +1,23 @@
+[package]
+name = "rohmmcli"
+version = "1.0.4-b"
+edition = "2024"
+license = "MIT"
+authors = ["Gokalp Celik"]
+description = "Detection of runs of homozygosity with a two-state hidden Markov model"
+
+[dependencies]
+anyhow = "1"
+libm = "0.2"
+ryu = "1"
+noodles-bgzf = "0.51"
+noodles-core = "0.20"
+noodles-csi = "0.60"
+noodles-tabix = "0.66"
+
+[dev-dependencies]
+tempfile = "3"
+
+[profile.release]
+lto = true
+codegen-units = 1
